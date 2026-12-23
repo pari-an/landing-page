@@ -1,3 +1,7 @@
+/*======================= 
+     GENERAL STYLING 
+======================= */
+
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@200;400;700&display=swap');
 
 body {
@@ -5,15 +9,75 @@ body {
   margin: 0;
 }
 
+button {
+  background-color: #3882F6;
+  padding: 5px 25px;
+  color:#E5E7EB;
+  border: none;
+  border-radius: 5px;
+}
+
+/* =================== 
+        HEADER 
+===================== */
+
 .header {
     background-color: #1F2937;
     padding: 40px;
 }
 
+#logo {
+  font-size: 24px;
+  color: #F9FAF8;
+}
+
+.header p {
+  font-size: 18px;
+  color: #E5E7EB;
+}
+
+.header ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===================== 
+          INFO 
+====================== */
+
+.title {
+  font-size: 36px;
+  color: #1F2937;
+  font-weight: 900;
+}
+
+.info p {
+  display: flex;
+  gap: 30px;
+  align-items: space-between;
+}
+
+/* ===================== 
+         QUOTE 
+======================== */
+
 .quote {
   background-color: #E5E7EB;
   padding: 40px;
 }
+
+h1 {
+  font-size: 36px;
+  font-weight: 300;
+  font-style: italic;
+}
+
+/* =================== 
+       CONTACT 
+===================== */
 
 .contact {
   background-color: #3882F6;
@@ -21,6 +85,14 @@ body {
   margin: 50px 100px;
   border-radius: 10px;
 }
+
+.contact button {
+  border: 1px solid #E5E7EB;
+}
+
+/* ====================
+       COPYRIGHT
+====================== */
 
 .copyright {
   background-color: #1F2937;
@@ -31,34 +103,8 @@ body {
   font-weight:200;
 }
 
-#logo {
-  font-size: 24px;
-  color: #F9FAF8;
-}
-
 #hero {
   font-size: 48px;
   color: #F9FAF8;
   font-weight: 900;
-}
-
-.header p {
-  font-size: 18px;
-  color: #E5E7EB;
-}
-
-button {
-  background-color: #3882F6;
-}
-
-.title {
-  font-size: 36px;
-  color: #1F2937;
-  font-weight: 900;
-}
-
-h1 {
-  font-size: 36px;
-  font-weight: 300;
-  font-style: italic;
 }
